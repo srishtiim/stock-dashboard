@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+yfinance
+scikit-learn
+sqlalchemy
+requests
+python-multipart

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+stock_data.db
+.vscode/
+.idea/
+venv/
+env/
+.DS_Store
+venv/
+__pycache__/
+*.pyc
+stock_data.db
+.env
